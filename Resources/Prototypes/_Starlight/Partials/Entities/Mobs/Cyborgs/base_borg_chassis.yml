@@ -1,7 +1,6 @@
 - type: !PartialOnly 'entity'
   id: BaseBorgChassisNotIonStormable
   components:
-  - type: TextToSpeech
   - type: Sprite
     sprite: Mobs/Silicon/Chassis/generic.rsi
   - type: MobThresholds
