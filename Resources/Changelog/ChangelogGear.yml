@@ -135,5 +135,12 @@ Entries:
   id: 5301
   time: '2026-12-11T15:50:34.000000+00:00'
   url: https://github.com/gear-station/Gear-Station/pull/53
+- author: Saver310
+  changes:
+  - message: Fixed duplicate Dr. Gibb bottle for the soda dispenser.
+    type: Fix
+  id: 5401
+  time: '2026-12-11T20:27:13.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/54
 Order: -1
 
