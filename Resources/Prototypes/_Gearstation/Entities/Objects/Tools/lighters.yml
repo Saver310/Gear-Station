@@ -1,0 +1,15 @@
+- type: entity
+  name: whiskey lighter
+  parent: Lighter
+  id: WhiskeyLighter
+  description: "Despite its name, it should not be dipped in a glass of whiskey."
+  components:
+  - type: Sprite
+    sprite: _Gearstation/Objects/Tools/Lighters/whiskey.rsi
+    layers:
+    - state: icon
+    - state: top
+    - state: lighter_flame
+      visible: false
+      shader: unshaded
+      map: [ "flame" ]
