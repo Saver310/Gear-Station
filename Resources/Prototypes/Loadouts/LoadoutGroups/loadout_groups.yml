@@ -132,6 +132,7 @@
   - ClothingMaskBreathTube
   - GoldenPersonalAI # Starlight end
   - AACTablet # DeltaV
+  - WhiskeyLighter # Gear
 
 - type: loadoutGroup
   id: Glasses

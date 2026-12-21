@@ -1,0 +1,6 @@
+- type: loadout
+  id: WhiskeyLighter
+  storage:
+    back:
+      - WhiskeyLighter
+  groupBy: "smokeables_gear"
